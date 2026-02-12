@@ -10,6 +10,11 @@ datadogRum.init({
   //  service: 'my-web-application',
   //  env: 'production',
   //  version: '1.0.0',
+  version: '1.0.0',
+  sessionSampleRate: 100,
+  sessionReplaySampleRate: 100,
+  trackBfcacheViews: true,
+  defaultPrivacyLevel: 'mask-user-input',
 });
 
 export default function Home() {
